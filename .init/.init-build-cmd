@@ -1,0 +1,4 @@
+{
+    "command": "npm install && npm run lint && npm run build",
+    "working_directory": "/tmp/kavia/workspace/code-generation/responsive-task-management-interface-1478-1492/nextjs_frontend"
+}
